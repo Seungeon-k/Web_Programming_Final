@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>간조 干潮 LOW TIDE</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/00_fonts.css">
+
+  <link rel="stylesheet" href="css/01_base.css">
+  <link rel="stylesheet" href="css/02_layout.css">
+  <link rel="stylesheet" href="css/03_motion.css">
+</head>
+<body>
+
+<main class="stage" id="stage">
+
+  <!-- 위에서 내려다본 해변: 파랑(바다) · 검정(모래, 타이틀) · 주황(드러난 사물) 세 가지 망점 -->
+  <canvas class="sea" id="sea" aria-hidden="true"></canvas>
+
+  <!-- 타이틀 LOW TIDE는 망점으로 그려지므로 글자는 스크린리더용 -->
+  <h1 class="sr-only">LOW TIDE 간조 干潮</h1>
+
+  <p class="series">조간대 미술관<br>겨울 기획전 07</p>
+
+  <div class="info">
+    <p class="info__title">간조<span>干潮</span></p>
+    <p class="info__message">물이 빠진 뒤에야<br>보이는 것들</p>
+    <p class="info__date">2026.12.18 — 2027.3.1</p>
+    <p class="info__place">조간대 미술관 3층 썰물홀<br>인천 옹진군 물때길 12</p>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+
+</main>
+
+<script src="js/lib/jquery.min.js"></script>
+<script src="js/01_state.js"></script>
+<script src="js/02_noise.js"></script>
+<script src="js/03_scene.js"></script>
+<script src="js/04_masks.js"></script>
+<script src="js/05_halftone.js"></script>
+<script src="js/06_main.js"></script>
+</body>
+</html>

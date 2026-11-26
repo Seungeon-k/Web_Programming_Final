@@ -1,0 +1,55 @@
+/* =========================================================
+   01_base.css — 토큰, 리셋, 스테이지(16:9 한 화면)
+   평면적인 네 가지 색: 종이 · 파랑 · 검정 · 주황
+   ========================================================= */
+
+:root {
+  --paper:  #ecebe5;   /* 바탕 = 거품 = 빈 곳 */
+  --blue:   #1f33ff;   /* 바다 */
+  --ink:    #141414;   /* 모래, 타이틀, 글자 */
+  --orange: #ff5a1f;   /* 물이 빠진 뒤 드러난 것 */
+
+  --f-display: "Big Shoulders Display", "Pretendard", sans-serif;
+  --f-sans:    "Pretendard", "Apple SD Gothic Neo", sans-serif;
+
+  --ease-tide: cubic-bezier(.65, .05, .25, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;            /* 스크롤 없음: 한 화면 구성 */
+  background: #d6d5cf;
+  color: var(--ink);
+  font-family: var(--f-sans);
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+p, h1 { margin: 0; padding: 0; }
+
+/* 화면 비율과 상관없이 16:9 가로 판형을 화면 안에 꽉 맞춤 */
+.stage {
+  position: relative;
+  width:  min(100vw, 177.778vh);
+  height: min(100vh, 56.25vw);
+  background: var(--paper);
+  overflow: hidden;
+  container-type: size;        /* 내부 크기는 cqw 단위로 비례 */
+  cursor: none;
+}
+
+.sea {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
