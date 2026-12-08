@@ -1,0 +1,76 @@
+/* =========================================================
+   02_layout.css — 정보는 작게, 그리드에 맞춰
+   거대한 망점 타이틀 LOW TIDE는 캔버스에 (04_masks.js)
+   ========================================================= */
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- 오른쪽 위: 바다 위의 작은 표기 ---------- */
+.series {
+  position: absolute;
+  top: 2.4cqw;
+  right: 3cqw;
+  text-align: right;
+  font-size: max(14px, 1.35cqw);
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--paper);
+  paint-order: stroke fill;
+  -webkit-text-stroke: .55cqw var(--blue);   /* 파란 망점 위에서 읽히도록 */
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* ---------- 왼쪽 칼럼: 모든 정보 ---------- */
+.info {
+  position: absolute;
+  left: 3cqw;
+  top: 11.6cqw;
+  z-index: 3;
+  pointer-events: none;
+  /* 모래 망점 위에서 읽히도록 글자 모양대로 종이색 테두리 */
+  paint-order: stroke fill;
+  -webkit-text-stroke: .6cqw var(--paper);
+}
+
+.info__title {
+  font-weight: 700;
+  font-size: 5.6cqw;
+  line-height: 1;
+  letter-spacing: -.02em;
+}
+.info__title span {
+  margin-left: .25em;
+  font-weight: 500;
+}
+
+.info__message {
+  margin-top: 1.4cqw;
+  font-weight: 700;
+  font-size: 2.1cqw;
+  line-height: 1.35;
+  letter-spacing: -.01em;
+}
+
+.info__date {
+  margin-top: 2.1cqw;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 3.5cqw;
+  line-height: 1;
+  letter-spacing: .01em;
+}
+
+.info__place {
+  margin-top: .9cqw;
+  font-size: max(14px, 1.35cqw);
+  font-weight: 700;
+  line-height: 1.45;
+  -webkit-text-stroke-width: .45cqw;
+}
